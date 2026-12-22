@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/weaveworks/weave-gitops,75,58
+/weaveworks/weave-gitops/issues,18,17
+/weaveworks/weave-gitops/pulls,12,10
+/weaveworks/weave-gitops/blob/main/doc/img/02-workload-detail.png,8,8
+/weaveworks/weave-gitops/blob/main/doc/img/01-workloads.png,7,7
+/weaveworks/weave-gitops/blob/693dafd494f1027c4bc740be9ffef98e21cdcfb6/CONTRIBUTING.md,5,5
+/weaveworks/weave-gitops/blob/main/doc/img/03-graph.png,5,4
+/weaveworks/weave-gitops/issues/1786,5,4
+/weaveworks/weave-gitops/blob/5e375f2abc8c39e4886346f060196c529de193b4/website/docs/references/cli-reference/gitops_suspend_terraform.md,4,4
+/weaveworks/weave-gitops/blob/7f1bf47a5247e6e688958785b02a2b2416b22376/doc/development-process.md,4,4
