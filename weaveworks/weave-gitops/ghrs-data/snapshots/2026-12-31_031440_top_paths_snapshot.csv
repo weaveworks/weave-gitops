@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/weaveworks/weave-gitops,76,61
+/weaveworks/weave-gitops/issues,24,21
+/weaveworks/weave-gitops/pulls,14,10
+/weaveworks/weave-gitops/blob/main/doc/img/02-workload-detail.png,11,10
+/weaveworks/weave-gitops/issues/5372,9,6
+/weaveworks/weave-gitops/releases,8,7
+/weaveworks/weave-gitops/blob/main/doc/img/01-workloads.png,8,6
+/weaveworks/weave-gitops/blob/700861ff74b9755c9a71ee5c1c4180b3cd1c9b09/README.md,5,5
+/weaveworks/weave-gitops/blob/main/charts/gitops-server/values.yaml,5,5
+/weaveworks/weave-gitops/issues/5223,5,5
